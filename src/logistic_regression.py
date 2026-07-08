@@ -41,6 +41,7 @@ def main():
         "Logistic Regression",
         cv_accuracy,
         cv_macro_f1,
+        zero_division=0
     )
 
     # ----------------------------------
@@ -60,6 +61,7 @@ def main():
         model,
         vectorizer,
         test_df,
+        zero_division=0,
     )
 
 
